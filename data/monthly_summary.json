@@ -1,0 +1,457 @@
+[
+  {
+    "month": "Dec-2019",
+    "total_systems": 7328,
+    "total_capacity_mwp": 193.32,
+    "monthly_generation_mwh": 62417572.0,
+    "new_systems": 0,
+    "new_capacity_kwp": 0,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 1448,
+        "total_capacity_kwp": 17.7636,
+        "monthly_mwh": 2852.424
+      },
+      "EVNSPC": {
+        "total_systems": 10599,
+        "total_capacity_kwp": 189.34619999999998,
+        "monthly_mwh": 58121.485
+      },
+      "EVNCPC": {
+        "total_systems": 4181,
+        "total_capacity_kwp": 99.79570000000001,
+        "monthly_mwh": 26589.536
+      },
+      "EVNHANOI": {
+        "total_systems": 459,
+        "total_capacity_kwp": 3.4168999999999996,
+        "monthly_mwh": 417.411
+      },
+      "EVNHCMC": {
+        "total_systems": 5636,
+        "total_capacity_kwp": 67.6219,
+        "monthly_mwh": 11307.102
+      }
+    }
+  },
+  {
+    "month": "Jan-2020",
+    "total_systems": 17081,
+    "total_capacity_mwp": 353.02,
+    "monthly_generation_mwh": 24919.82,
+    "new_systems": 9753,
+    "new_capacity_kwp": 159700.0,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 1533,
+        "total_capacity_kwp": 19045.18,
+        "monthly_mwh": 622.2950000000001
+      },
+      "EVNSPC": {
+        "total_systems": 11148,
+        "total_capacity_kwp": 219369.84,
+        "monthly_mwh": 15189.816000000003
+      },
+      "EVNCPC": {
+        "total_systems": 4378,
+        "total_capacity_kwp": 114465.70999999999,
+        "monthly_mwh": 9105.629
+      },
+      "EVNHANOI": {
+        "total_systems": 490,
+        "total_capacity_kwp": 3821.709999999999,
+        "monthly_mwh": 78.023
+      },
+      "EVNHCMC": {
+        "total_systems": 5911,
+        "total_capacity_kwp": 71918.85,
+        "monthly_mwh": 2414.2099999999996
+      }
+    }
+  },
+  {
+    "month": "Feb-2020",
+    "total_systems": 18259,
+    "total_capacity_mwp": 395.87,
+    "monthly_generation_mwh": 32998.99,
+    "new_systems": 1178,
+    "new_capacity_kwp": 42850.00000000002,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 1617,
+        "total_capacity_kwp": 19997.25,
+        "monthly_mwh": 656.262
+      },
+      "EVNSPC": {
+        "total_systems": 11684,
+        "total_capacity_kwp": 244063.74,
+        "monthly_mwh": 19472.719
+      },
+      "EVNCPC": {
+        "total_systems": 4541,
+        "total_capacity_kwp": 125538.08,
+        "monthly_mwh": 12323.88
+      },
+      "EVNHANOI": {
+        "total_systems": 527,
+        "total_capacity_kwp": 4279.239999999999,
+        "monthly_mwh": 59.912
+      },
+      "EVNHCMC": {
+        "total_systems": 6090,
+        "total_capacity_kwp": 76017.54000000001,
+        "monthly_mwh": 3762.34
+      }
+    }
+  },
+  {
+    "month": "Mar-2020",
+    "total_systems": 19709,
+    "total_capacity_mwp": 438.3,
+    "monthly_generation_mwh": 35404.02,
+    "new_systems": 1450,
+    "new_capacity_kwp": 42430.00000000001,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 1793,
+        "total_capacity_kwp": 23439.769999999997,
+        "monthly_mwh": 947.244
+      },
+      "EVNSPC": {
+        "total_systems": 12594,
+        "total_capacity_kwp": 262947.66,
+        "monthly_mwh": 20351.466
+      },
+      "EVNCPC": {
+        "total_systems": 4878,
+        "total_capacity_kwp": 145466.3,
+        "monthly_mwh": 13633.895
+      },
+      "EVNHANOI": {
+        "total_systems": 576,
+        "total_capacity_kwp": 6805.529999999999,
+        "monthly_mwh": 107.808
+      },
+      "EVNHCMC": {
+        "total_systems": 6452,
+        "total_capacity_kwp": 80708.41,
+        "monthly_mwh": 3560.045
+      }
+    }
+  },
+  {
+    "month": "Apr-2020",
+    "total_systems": 21031,
+    "total_capacity_mwp": 488.89,
+    "monthly_generation_mwh": 42382.35,
+    "new_systems": 1322,
+    "new_capacity_kwp": 50589.99999999998,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 1914,
+        "total_capacity_kwp": 27499.339999999997,
+        "monthly_mwh": 928.338
+      },
+      "EVNSPC": {
+        "total_systems": 13469,
+        "total_capacity_kwp": 295209.74000000005,
+        "monthly_mwh": 24253.08
+      },
+      "EVNCPC": {
+        "total_systems": 5186,
+        "total_capacity_kwp": 159479.91,
+        "monthly_mwh": 16678.426
+      },
+      "EVNHANOI": {
+        "total_systems": 614,
+        "total_capacity_kwp": 7266.619999999999,
+        "monthly_mwh": 91.305
+      },
+      "EVNHCMC": {
+        "total_systems": 6662,
+        "total_capacity_kwp": 83788.73999999999,
+        "monthly_mwh": 4067.299
+      }
+    }
+  },
+  {
+    "month": "May-2020",
+    "total_systems": 23999,
+    "total_capacity_mwp": 555.03,
+    "monthly_generation_mwh": 47043.76,
+    "new_systems": 2968,
+    "new_capacity_kwp": 66139.99999999999,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 2320,
+        "total_capacity_kwp": 32185.72,
+        "monthly_mwh": 1969.452
+      },
+      "EVNSPC": {
+        "total_systems": 15192,
+        "total_capacity_kwp": 335027.33,
+        "monthly_mwh": 26425.648
+      },
+      "EVNCPC": {
+        "total_systems": 5946,
+        "total_capacity_kwp": 184462.08000000002,
+        "monthly_mwh": 18482.165
+      },
+      "EVNHANOI": {
+        "total_systems": 678,
+        "total_capacity_kwp": 7880.120000000001,
+        "monthly_mwh": 196.715
+      },
+      "EVNHCMC": {
+        "total_systems": 7370,
+        "total_capacity_kwp": 92838.98999999999,
+        "monthly_mwh": 4231.829
+      }
+    }
+  },
+  {
+    "month": "Jun-2020",
+    "total_systems": 27943,
+    "total_capacity_mwp": 660.07,
+    "monthly_generation_mwh": 53180.31,
+    "new_systems": 3944,
+    "new_capacity_kwp": 105040.00000000007,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 2951,
+        "total_capacity_kwp": 40986.240000000005,
+        "monthly_mwh": 3105.619
+      },
+      "EVNSPC": {
+        "total_systems": 17264,
+        "total_capacity_kwp": 386443.24,
+        "monthly_mwh": 28924.462
+      },
+      "EVNCPC": {
+        "total_systems": 7168,
+        "total_capacity_kwp": 224836.56000000003,
+        "monthly_mwh": 20698.98
+      },
+      "EVNHANOI": {
+        "total_systems": 882,
+        "total_capacity_kwp": 9403.02,
+        "monthly_mwh": 435.34
+      },
+      "EVNHCMC": {
+        "total_systems": 8124,
+        "total_capacity_kwp": 103404.14,
+        "monthly_mwh": 4165.499
+      }
+    }
+  },
+  {
+    "month": "Jul-2020",
+    "total_systems": 33415,
+    "total_capacity_mwp": 843.99,
+    "monthly_generation_mwh": 57842.86,
+    "new_systems": 5472,
+    "new_capacity_kwp": 183919.99999999997,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 3809,
+        "total_capacity_kwp": 55625.600000000006,
+        "monthly_mwh": 3663.23
+      },
+      "EVNSPC": {
+        "total_systems": 20056,
+        "total_capacity_kwp": 470758.01,
+        "monthly_mwh": 29608.805
+      },
+      "EVNCPC": {
+        "total_systems": 8938,
+        "total_capacity_kwp": 309374.06,
+        "monthly_mwh": 24137.251
+      },
+      "EVNHANOI": {
+        "total_systems": 1117,
+        "total_capacity_kwp": 11658.36,
+        "monthly_mwh": 407.267
+      },
+      "EVNHCMC": {
+        "total_systems": 8917,
+        "total_capacity_kwp": 117658.03,
+        "monthly_mwh": 4572.861
+      }
+    }
+  },
+  {
+    "month": "Aug-2020",
+    "total_systems": 38544,
+    "total_capacity_mwp": 1034.1,
+    "monthly_generation_mwh": 77134.13,
+    "new_systems": 5129,
+    "new_capacity_kwp": 190109.9999999999,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 4366,
+        "total_capacity_kwp": 67019.71,
+        "monthly_mwh": 4132.666
+      },
+      "EVNSPC": {
+        "total_systems": 23036,
+        "total_capacity_kwp": 567683.69,
+        "monthly_mwh": 39131.189
+      },
+      "EVNCPC": {
+        "total_systems": 10505,
+        "total_capacity_kwp": 390910.55000000005,
+        "monthly_mwh": 33368.743
+      },
+      "EVNHANOI": {
+        "total_systems": 1216,
+        "total_capacity_kwp": 12506.220000000001,
+        "monthly_mwh": 440.137
+      },
+      "EVNHCMC": {
+        "total_systems": 9508,
+        "total_capacity_kwp": 129965.98999999999,
+        "monthly_mwh": 5598.637
+      }
+    }
+  },
+  {
+    "month": "Sep-2020",
+    "total_systems": 45168,
+    "total_capacity_mwp": 1387.74,
+    "monthly_generation_mwh": 111257.59,
+    "new_systems": 6624,
+    "new_capacity_kwp": 353640.0000000001,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 5143,
+        "total_capacity_kwp": 85035.41,
+        "monthly_mwh": 6037.391
+      },
+      "EVNSPC": {
+        "total_systems": 26517,
+        "total_capacity_kwp": 745095.1699999999,
+        "monthly_mwh": 55408.346
+      },
+      "EVNCPC": {
+        "total_systems": 12812,
+        "total_capacity_kwp": 548591.44,
+        "monthly_mwh": 49200.028
+      },
+      "EVNHANOI": {
+        "total_systems": 1435,
+        "total_capacity_kwp": 14602.79,
+        "monthly_mwh": 577.127
+      },
+      "EVNHCMC": {
+        "total_systems": 10232,
+        "total_capacity_kwp": 149861.77,
+        "monthly_mwh": 7668.426
+      }
+    }
+  },
+  {
+    "month": "Oct-2020",
+    "total_systems": 53057,
+    "total_capacity_mwp": 1843.5,
+    "monthly_generation_mwh": 115515.14,
+    "new_systems": 7889,
+    "new_capacity_kwp": 455760.0,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 5881,
+        "total_capacity_kwp": 110996.23999999999,
+        "monthly_mwh": 5655.887
+      },
+      "EVNSPC": {
+        "total_systems": 31226,
+        "total_capacity_kwp": 994439.97,
+        "monthly_mwh": 58801.256
+      },
+      "EVNCPC": {
+        "total_systems": 15184,
+        "total_capacity_kwp": 728153.9,
+        "monthly_mwh": 50583.134
+      },
+      "EVNHANOI": {
+        "total_systems": 1576,
+        "total_capacity_kwp": 17764.079999999998,
+        "monthly_mwh": 635.661
+      },
+      "EVNHCMC": {
+        "total_systems": 11016,
+        "total_capacity_kwp": 173580.85000000003,
+        "monthly_mwh": 6704.165
+      }
+    }
+  },
+  {
+    "month": "Nov-2020",
+    "total_systems": 61509,
+    "total_capacity_mwp": 2647.65,
+    "monthly_generation_mwh": 152762.58,
+    "new_systems": 8452,
+    "new_capacity_kwp": 804150.0000000001,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 6574,
+        "total_capacity_kwp": 150976.13,
+        "monthly_mwh": 6215.111
+      },
+      "EVNSPC": {
+        "total_systems": 36265,
+        "total_capacity_kwp": 1457656.9700000002,
+        "monthly_mwh": 81103.14
+      },
+      "EVNCPC": {
+        "total_systems": 17820,
+        "total_capacity_kwp": 1026405.0000000001,
+        "monthly_mwh": 64860.9
+      },
+      "EVNHANOI": {
+        "total_systems": 1708,
+        "total_capacity_kwp": 20143.39,
+        "monthly_mwh": 682.82
+      },
+      "EVNHCMC": {
+        "total_systems": 11914,
+        "total_capacity_kwp": 220314.39,
+        "monthly_mwh": 8893.606
+      }
+    }
+  },
+  {
+    "month": "Dec-2020",
+    "total_systems": 89859,
+    "total_capacity_mwp": 9349.7,
+    "monthly_generation_mwh": 206369.14,
+    "new_systems": 28350,
+    "new_capacity_kwp": 6702050.000000001,
+    "regions": {
+      "EVNNPC": {
+        "total_systems": 8868,
+        "total_capacity_kwp": 577578.24,
+        "monthly_mwh": 7988.466
+      },
+      "EVNSPC": {
+        "total_systems": 54648,
+        "total_capacity_kwp": 5657812.82,
+        "monthly_mwh": 121316.134
+      },
+      "EVNCPC": {
+        "total_systems": 25330,
+        "total_capacity_kwp": 3094850.5300000003,
+        "monthly_mwh": 76315.731
+      },
+      "EVNHANOI": {
+        "total_systems": 2112,
+        "total_capacity_kwp": 35923.55,
+        "monthly_mwh": 817.767
+      },
+      "EVNHCMC": {
+        "total_systems": 14254,
+        "total_capacity_kwp": 364701.80000000005,
+        "monthly_mwh": 9960.641
+      }
+    }
+  }
+]

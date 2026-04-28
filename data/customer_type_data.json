@@ -1,0 +1,197 @@
+[
+  {
+    "month": "12/2019",
+    "quantity": {
+      "industrial": 1247.0,
+      "commercial": 1594.0,
+      "administrative": 377.0,
+      "household": 19105.0
+    },
+    "capacity_kwp": {
+      "industrial": 190933.8,
+      "commercial": 21662.55,
+      "administrative": 17006.5,
+      "household": 123911.1
+    }
+  },
+  {
+    "month": "01/2020",
+    "quantity": {
+      "industrial": 1363.0,
+      "commercial": 1686.0,
+      "administrative": 397.0,
+      "household": 20014.0
+    },
+    "capacity_kwp": {
+      "industrial": 226082.96,
+      "commercial": 51533.05,
+      "administrative": 19735.09,
+      "household": 131270.19
+    }
+  },
+  {
+    "month": "02/2020",
+    "quantity": {
+      "industrial": 1444.0,
+      "commercial": 1779.0,
+      "administrative": 419.0,
+      "household": 20817.0
+    },
+    "capacity_kwp": {
+      "industrial": 253647.55,
+      "commercial": 55772.34,
+      "administrative": 23216.82,
+      "household": 137259.14
+    }
+  },
+  {
+    "month": "03/2020",
+    "quantity": {
+      "industrial": 1594.0,
+      "commercial": 1900.0,
+      "administrative": 458.0,
+      "household": 22341.0
+    },
+    "capacity_kwp": {
+      "industrial": 288148.42,
+      "commercial": 57190.73,
+      "administrative": 25757.14,
+      "household": 148271.38
+    }
+  },
+  {
+    "month": "04/2020",
+    "quantity": {
+      "industrial": 1711.0,
+      "commercial": 1990.0,
+      "administrative": 489.0,
+      "household": 23655.0
+    },
+    "capacity_kwp": {
+      "industrial": 322698.14,
+      "commercial": 61662.33,
+      "administrative": 29514.36,
+      "household": 159369.52
+    }
+  },
+  {
+    "month": "05/2020",
+    "quantity": {
+      "industrial": 1920.0,
+      "commercial": 2162.0,
+      "administrative": 535.0,
+      "household": 26889.0
+    },
+    "capacity_kwp": {
+      "industrial": 365273.77,
+      "commercial": 69539.0,
+      "administrative": 31309.56,
+      "household": 186271.91
+    }
+  },
+  {
+    "month": "06/2020",
+    "quantity": {
+      "industrial": 2239.0,
+      "commercial": 2430.0,
+      "administrative": 616.0,
+      "household": 31104.0
+    },
+    "capacity_kwp": {
+      "industrial": 419782.43,
+      "commercial": 83098.48,
+      "administrative": 35242.08,
+      "household": 226950.21
+    }
+  },
+  {
+    "month": "07/2020",
+    "quantity": {
+      "industrial": 2716.0,
+      "commercial": 2808.0,
+      "administrative": 692.0,
+      "household": 36621.0
+    },
+    "capacity_kwp": {
+      "industrial": 526565.14,
+      "commercial": 103163.61,
+      "administrative": 37287.06,
+      "household": 298058.25
+    }
+  },
+  {
+    "month": "08/2020",
+    "quantity": {
+      "industrial": 3211.0,
+      "commercial": 3110.0,
+      "administrative": 750.0,
+      "household": 41560.0
+    },
+    "capacity_kwp": {
+      "industrial": 622606.87,
+      "commercial": 125344.75,
+      "administrative": 43337.69,
+      "household": 376796.85
+    }
+  },
+  {
+    "month": "09/2020",
+    "quantity": {
+      "industrial": 3989.0,
+      "commercial": 3486.0,
+      "administrative": 842.0,
+      "household": 47822.0
+    },
+    "capacity_kwp": {
+      "industrial": 847220.62,
+      "commercial": 152412.27,
+      "administrative": 55232.02,
+      "household": 488321.67
+    }
+  },
+  {
+    "month": "10/2020",
+    "quantity": {
+      "industrial": 4998.0,
+      "commercial": 3870.0,
+      "administrative": 950.0,
+      "household": 55065.0
+    },
+    "capacity_kwp": {
+      "industrial": 1138677.07,
+      "commercial": 180775.61,
+      "administrative": 73984.84,
+      "household": 631497.52
+    }
+  },
+  {
+    "month": "11/2020",
+    "quantity": {
+      "industrial": 6465.0,
+      "commercial": 4344.0,
+      "administrative": 1046.0,
+      "household": 62426.0
+    },
+    "capacity_kwp": {
+      "industrial": 1727915.75,
+      "commercial": 248445.52,
+      "administrative": 96183.78,
+      "household": 802950.83
+    }
+  },
+  {
+    "month": "12/2020",
+    "quantity": {
+      "industrial": 15598.0,
+      "commercial": 6103.0,
+      "administrative": 1497.0,
+      "household": 82014.0
+    },
+    "capacity_kwp": {
+      "industrial": 7519561.5,
+      "commercial": 641065.34,
+      "administrative": 205124.51,
+      "household": 1365115.59
+    }
+  }
+]

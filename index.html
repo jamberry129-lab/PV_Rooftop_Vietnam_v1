@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vietnam Rooftop Solar PV Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <div class="header-row">
+      <div>
+        <h1>Vietnam Rooftop Solar PV Dashboard</h1>
+        <p>Monitoring data from EVN — Dec 2019 to Dec 2020</p>
+      </div>
+      <div class="header-controls">
+        <label for="monthSelect">Month:</label>
+        <select id="monthSelect"></select>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="container">
+  <!-- KPI Cards -->
+  <section class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-label">Total RTS Systems</div>
+      <div class="kpi-value" id="kpiSystems">—</div>
+      <div class="kpi-change" id="kpiSystemsChange"></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Total Capacity</div>
+      <div class="kpi-value" id="kpiCapacity">—</div>
+      <div class="kpi-change" id="kpiCapacityChange"></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Monthly Generation</div>
+      <div class="kpi-value" id="kpiMonthly">—</div>
+      <div class="kpi-change" id="kpiMonthlyChange"></div>
+    </div>
+    <div class="kpi-card">
+      <div class="kpi-label">Cumulative Generation</div>
+      <div class="kpi-value" id="kpiCumulative">—</div>
+      <div class="kpi-change" id="kpiCumulativeChange"></div>
+    </div>
+  </section>
+
+  <!-- Query Panel -->
+  <section class="query-panel">
+    <div class="query-header">
+      <span class="query-icon">🔍</span>
+      <h3>Truy vấn dữ liệu</h3>
+      <span class="query-subtitle">Tìm kiếm, lọc và so sánh theo tỉnh thành</span>
+    </div>
+
+    <div class="query-tabs">
+      <button class="qtab active" onclick="switchQueryTab('search', this)">Tìm kiếm tỉnh</button>
+      <button class="qtab" onclick="switchQueryTab('filter', this)">Lọc & xếp hạng</button>
+      <button class="qtab" onclick="switchQueryTab('compare', this)">So sánh 2 tỉnh</button>
+    </div>
+
+    <!-- Tab 1: Tìm kiếm tỉnh -->
+    <div id="tabSearch" class="qtab-content active">
+      <div class="query-row">
+        <input type="text" id="searchInput" placeholder="Nhập tên tỉnh... (vd: Hà Nội, Bình Dương)" oninput="runSearch()" />
+        <select id="searchMonth">
+          <option value="">-- Chọn tháng --</option>
+        </select>
+      </div>
+      <div id="searchResults" class="query-results"></div>
+    </div>
+
+    <!-- Tab 2: Lọc & xếp hạng -->
+    <div id="tabFilter" class="qtab-content">
+      <div class="query-row">
+        <select id="filterMonth">
+          <option value="">-- Chọn tháng --</option>
+        </select>
+        <select id="filterMetric">
+          <option value="capacity">Công suất (MWp)</option>
+          <option value="systems">Số hệ thống</option>
+          <option value="generation">Sản lượng (MWh)</option>
+        </select>
+        <select id="filterTop">
+          <option value="10">Top 10</option>
+          <option value="20">Top 20</option>
+          <option value="all">Tất cả</option>
+        </select>
+        <button class="query-btn" onclick="runFilter()">Truy vấn</button>
+      </div>
+      <div id="filterResults" class="query-results"></div>
+    </div>
+
+    <!-- Tab 3: So sánh 2 tỉnh -->
+    <div id="tabCompare" class="qtab-content">
+      <div class="query-row">
+        <div class="compare-inputs">
+          <div>
+            <label>Tỉnh 1</label>
+            <input type="text" id="compareA" placeholder="vd: Hà Nội" oninput="suggestProvince('compareA', 'suggestA')" />
+            <div id="suggestA" class="suggest-list"></div>
+          </div>
+          <div class="compare-vs">VS</div>
+          <div>
+            <label>Tỉnh 2</label>
+            <input type="text" id="compareB" placeholder="vd: TP HCM" oninput="suggestProvince('compareB', 'suggestB')" />
+            <div id="suggestB" class="suggest-list"></div>
+          </div>
+        </div>
+        <button class="query-btn" onclick="runCompare()">So sánh</button>
+      </div>
+      <div id="compareResults" class="query-results"></div>
+    </div>
+  </section>
+
+  <!-- Charts Row 1: Cumulative Capacity & Monthly Systems -->
+  <section class="chart-grid">
+    <div class="chart-card">
+      <h3>Total Installed Capacity</h3>
+      <p class="chart-subtitle">Cumulative capacity (MWp) — Dec 2019 to Dec 2020</p>
+      <canvas id="chartCapacity"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>New Systems Per Month</h3>
+      <p class="chart-subtitle">Number of new RTS installations each month</p>
+      <canvas id="chartNewSystems"></canvas>
+    </div>
+  </section>
+
+  <!-- Charts Row 2: Monthly Capacity & Generation -->
+  <section class="chart-grid">
+    <div class="chart-card">
+      <h3>New Capacity Per Month</h3>
+      <p class="chart-subtitle">Newly installed capacity (MWp) each month</p>
+      <canvas id="chartNewCapacity"></canvas>
+    </div>
+    <div class="chart-card">
+      <h3>Monthly Generation</h3>
+      <p class="chart-subtitle">Electricity supplied to grid (MWh) each month</p>
+      <canvas id="chartGeneration"></canvas>
+    </div>
+  </section>
+
+  <!-- Stacked Bar: Customer Type -->
+  <section class="chart-grid">
+    <div class="chart-card full-width">
+      <h3>Breakdown by Customer Type</h3>
+      <p class="chart-subtitle">Distribution across Industrial, Commercial, Administrative, and Household sectors</p>
+      <div class="chart-controls">
+        <button class="active" data-metric="quantity" onclick="switchCustomerMetric('quantity', this)">Systems Count</button>
+        <button data-metric="capacity" onclick="switchCustomerMetric('capacity', this)">Capacity (kWp)</button>
+      </div>
+      <canvas id="chartCustomerType"></canvas>
+    </div>
+  </section>
+
+  <!-- Map & Top Provinces -->
+  <section class="map-section">
+    <div class="chart-card">
+      <h3>Rooftop Solar by Province</h3>
+      <p class="chart-subtitle">Installed capacity distribution across Vietnam</p>
+      <div class="chart-controls map-metric-controls">
+        <button class="active" data-metric="capacity" onclick="switchMapMetric('capacity', this)">Công suất</button>
+        <button data-metric="systems" onclick="switchMapMetric('systems', this)">Hệ thống</button>
+        <button data-metric="generation" onclick="switchMapMetric('generation', this)">Sản lượng</button>
+        <button data-metric="ghi" onclick="switchMapMetric('ghi', this)">GHI</button>
+        <button data-metric="population" onclick="switchMapMetric('population', this)">Dân số</button>
+        <button data-metric="potential" onclick="switchMapMetric('potential', this)">Tiềm năng LT</button>
+      </div>
+      <div id="map"></div>
+      <div class="map-legend">
+        <span class="legend-metric-label" style="font-size:11px;color:#5f6368;margin-right:4px">Công suất (MWp)</span>
+        <span>Thấp</span>
+        <div class="legend-bar">
+          <span style="background:#feedde"></span>
+          <span style="background:#fdbe85"></span>
+          <span style="background:#fd8d3c"></span>
+          <span style="background:#e6550d"></span>
+          <span style="background:#a63603"></span>
+        </div>
+        <span>Cao</span>
+      </div>
+    </div>
+    <div class="chart-card" id="topProvincesCard">
+      <h3>Top 10 Provinces</h3>
+      <p class="chart-subtitle">By total installed capacity (MWp)</p>
+      <canvas id="chartTopProvinces"></canvas>
+    </div>
+  </section>
+
+  <!-- Region breakdown -->
+  <section class="chart-grid">
+    <div class="chart-card full-width">
+      <h3>Capacity by Region</h3>
+      <p class="chart-subtitle">Monthly capacity growth across 5 EVN power corporations</p>
+      <canvas id="chartRegions"></canvas>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Data source: EVN RTS Monitoring Reports (Dec 2019 — Dec 2020)</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
